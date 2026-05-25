@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    -webkit-font-smoothing: antialiased;
+  }
+
+  blockquote {
+    @apply border-l-2 border-accent pl-4 italic text-ink/90;
+  }
+
+  h1, h2, h3 {
+    @apply font-sans tracking-tight;
+  }
+}
